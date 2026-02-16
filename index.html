@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 🤍</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 20px;
+        width: 90%;
+        max-width: 500px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        background: #ff6b81;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    button:hover {
+        background: #ff4757;
+        transform: scale(1.05);
+    }
+
+    .message {
+        margin-top: 20px;
+        display: none;
+        line-height: 1.6;
+        animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hey My Love 🤍</h1>
+    <button id="readBtn" onclick="showMessage()">Click to Read</button>
+
+    <div class="message" id="message">
+        <p>
+            I want to apologise for anything I said that may have hurt you this weekend. 
+            I was disappointed, and I didn’t express it in the healthiest way.
+        </p>
+        <p>
+            At the same time, my feelings come from wanting better for us. 
+            I really want us to be intentional about creating a healthy environment 
+            where we both feel valued and heard. That matters to me.
+        </p>
+        <p>
+            And thank you so much for the Valentine’s gift. I really loved it and 
+            I truly appreciate the effort you put into it. It meant a lot to me.
+        </p>
+        <p>
+            I love you, and I’m willing to work on how I communicate — 
+            I just hope we can both meet each other halfway. 🤍
+        </p>
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+    document.getElementById("readBtn").style.display = "none";
+}
+</script>
+
+</body>
+</html>
